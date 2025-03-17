@@ -1,0 +1,22 @@
+The Game is designed to work with a keyboard with plans for controller support.
+Here are the default controls for playing the game:
+
+Menu Navigation
+* Select - WASD
+* Cancel - Escape
+* Confirm - Enter
+
+Player Movement
+* Forward / Backstep - W/S
+* Step Left / Right - A/D
+* Turn Right / Left - Q/E
+* Interact - U
+* Open Options Menu - F1
+
+Combat Controls
+* Left Hand Action - J
+* Right Hand Action - L
+* Dodge - K
+* Open Items Menu - I
+* Combat Submenu Select - IJKL
+* Combat Submenu Cancel - Escape
